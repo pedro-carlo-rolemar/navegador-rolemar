@@ -58,5 +58,13 @@
     {
         "nome": "Sankhya Teste",
         "url": "https://rolemar-teste.sankhyacloud.com.br/mge/"
+    },
+    {
+        "nome": "Rolemar.com",
+        "url": "https://www.rolemar.com"
+    },
+    {
+        "nome": "Rolemar Master",
+        "url": "https://rolemarmaster.com"
     }
 ]

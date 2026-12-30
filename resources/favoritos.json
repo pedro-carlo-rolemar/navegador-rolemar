@@ -1,0 +1,62 @@
+[
+    {
+        "nome": "Sankhya Produção",
+        "url": "https://rolemar.sankhyacloud.com.br/mge/"
+    },
+    {
+        "nome": "Sankhya Produção Wms (nó 18)",
+        "url": "https://wms-rolemar.sankhyacloud.com.br/mge/"
+    },
+    {
+        "nome": "Sankhya Produção (nó 24)",
+        "url": "https://rolemar.sankhyacloud.com.br/mge/",
+        "cookie": [
+            {
+                "nome": "X-OCI-LBS-Route-SkOm",
+                "valor": "419d98031abf176d7cf216814df732abe69ea5b3"
+            }
+        ]
+    },
+    {
+        "nome": "Sankhya Produção (nó 26)",
+        "url": "https://rolemar.sankhyacloud.com.br/mge/",
+        "cookie": [
+            {
+                "nome": "X-OCI-LBS-Route-SkOm",
+                "valor": "84494689fee04939860ce73821e78ac9def983df"
+            }
+        ]
+    },
+    {
+        "nome": "Sankhya Produção (nó 27)",
+        "url": "https://rolemar.sankhyacloud.com.br/mge/",
+        "cookie": [
+            {
+                "nome": "X-OCI-LBS-Route-SkOm",
+                "valor": "b548d83a5ef435e4eb0c00f31cff96fa4cdd8fce"
+            }
+        ]
+    },
+    {
+        "nome": "Sankhya Produção Api (nó 28)",
+        "url": "https://app.rolemar.sankhyacloud.com.br/mge/"
+    },
+    {
+        "nome": "Sankhya Produção (nó 29)",
+        "url": "https://rolemar.sankhyacloud.com.br/mge/",
+        "cookie": [
+            {
+                "nome": "X-OCI-LBS-Route-SkOm",
+                "valor": "f572349399800bae852d01aa4e6b133b6dbd5451"
+            }
+        ]
+    },
+    {
+        "nome": "Sankhya Produção Jobs (nó 30)",
+        "url": "https://rolemar-jobs.sankhyacloud.com.br/mge/"
+    },
+    {
+        "nome": "Sankhya Teste",
+        "url": "https://rolemar-teste.sankhyacloud.com.br/mge/"
+    }
+]

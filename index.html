@@ -1,0 +1,53 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <title>Navegador Rolemar</title>
+    </head>
+
+    <body>
+        <div id="tab-bar"></div>
+        <header id="home-header">
+            <h1>Home</h1>
+        </header>
+        <div id="favoritos-page">
+            <div id="home-content">
+                <section id="config-section">
+                    <h2>Configurações</h2>
+                    <ul id="config-list">
+                        <li>
+                            <button id="about-button" class="list-button" type="button">
+                                Sobre
+                            </button>
+                        </li>
+                    </ul>
+                </section>
+
+                <hr class="section-divider" />
+
+                <section id="favoritos-section">
+                    <h2>Favoritos</h2>
+                    <ul id="favoritos-list"></ul>
+                </section>
+            </div>
+        </div>
+
+        <div id="about-modal" class="modal modal--hidden">
+            <div class="modal__backdrop"></div>
+            <div class="modal__box">
+                <button
+                    id="about-close-button"
+                    class="modal__close"
+                    type="button"
+                    aria-label="Fechar"
+                >
+                    ×
+                </button>
+                <h2 id="about-name"></h2>
+                <p id="about-version"></p>
+                <button id="about-repo-button" class="modal__link" type="button"></button>
+            </div>
+        </div>
+        <script type="module" src="/src/renderer.js"></script>
+    </body>
+</html>
